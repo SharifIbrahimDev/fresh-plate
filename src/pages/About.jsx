@@ -31,7 +31,7 @@ export default function About() {
         </ul>
       </div>
 
-      <div className="contact-box">
+      {/* <div className="contact-box">
         <h2>Contact Us</h2>
         {submitted && (
           <p className="success-msg">
@@ -73,7 +73,7 @@ export default function About() {
             Send Message
           </button>
         </form>
-      </div>
+      </div> */}
     </section>
   );
 }

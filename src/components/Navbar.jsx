@@ -11,7 +11,7 @@ export default function Navbar() {
           <NavLink to="/" end>
             Home
           </NavLink>
-          <NavLink to="/about">About &amp; Contact</NavLink>
+          <NavLink to="/about">About Us</NavLink>
         </nav>
       </div>
     </header>

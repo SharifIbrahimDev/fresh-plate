@@ -25,7 +25,7 @@ export default function Home() {
           you can spend less time cooking and more time enjoying great food.
         </p>
         <Link to="/about" className="btn">
-          About &amp; Contact Us
+          About Us
         </Link>
       </div>
 
